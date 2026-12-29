@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f1ed">
+    <meta name="description" content="A little digital birthday surprise, made with love for Helene.">
+    <title>Helene's Sweet Sixteen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="config.js" defer></script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Überspringe zur Party</a>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Back to the beginning">H<span>♡</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span><i></i><i></i>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#her">DAS MÄDCHEN</a>
+        <a href="#reasons">16 GRÜNDE</a>
+        <a href="#music">DIE MUSIK</a>
+        <a href="#surprise">ÜBERRASCHUNG</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle color theme">
+        <span aria-hidden="true">☾</span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="orb orb-one" aria-hidden="true"></div>
+        <div class="orb orb-two" aria-hidden="true"></div>
+        <div class="sparkle-field" aria-hidden="true"></div>
+        <p class="eyebrow hero-kicker">EIN TAG NUR FÜR DICH <span>✦</span> <span data-year>2026</span></p>
+        <h1 id="hero-title" class="hero-title"><span data-name>HELENE</span></h1>
+        <p class="hero-subtitle">SWEET <span data-age>16</span></p>
+        <p class="hero-quote">“Eine kleine Party hat noch nie jemanden getötet.”</p>
+        <div class="countdown-wrap" aria-label="Countdown to the celebration">
+      <p class="countdown-label">DER COUNTDOWN LÄUFT</p>
+          <div class="countdown" aria-live="polite">
+            <div><strong data-time="days">000</strong><span>DAYS</span></div>
+            <i>:</i>
+            <div><strong data-time="hours">00</strong><span>HOURS</span></div>
+            <i>:</i>
+            <div><strong data-time="minutes">00</strong><span>MIN</span></div>
+            <i>:</i>
+            <div><strong data-time="seconds">00</strong><span>SEC</span></div>
+          </div>
+          <p class="countdown-note" data-countdown-note></p>
+        </div>
+      <a class="button button-dark hero-cta" href="#her">STARTE DIE FEIER <span aria-hidden="true">↘</span></a>
+        <div class="hero-stamp" aria-hidden="true"><span>THE<br>BIG<br>ONE</span><b>16</b></div>
+        <a class="scroll-cue" href="#her" aria-label="Scroll to the birthday girl"><span></span>WISCHE FÜR MEHR</a>
+      </section>
+
+      <section class="birthday section-pad" id="her" aria-labelledby="birthday-title">
+        <div class="section-index reveal">01 <span>— EINE NACHRICHT FÜR DICH</span></div>
+        <div class="birthday-layout">
+          <div class="birthday-copy reveal">
+            <h2 id="birthday-title">Heute <br>ist dein <em>Tag.</em></h2>
+            <p class="birthday-message" data-birthday-message></p>
+            <div class="signature"><span>mit all deiner liebe</span><b data-name>Helene</b><i aria-hidden="true">♡</i></div>
+          </div>
+          <div class="birthday-art reveal" aria-hidden="true">
+            <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+            <div class="art-star star-one">✳</div><div class="art-star star-two">✦</div>
+            <div class="art-number">16</div>
+            <div class="art-caption">ein neues<br>Kapitel beginnt</div>
+            <div class="art-heart">♡</div>
+          </div>
+        </div>
+        <span class="margin-note" aria-hidden="true">DU, IMMER.</span>
+      </section>
+
+      <section class="reasons section-pad" id="reasons" aria-labelledby="reasons-title">
+        <div class="section-index reveal">02 <span>— DIE KLEINEN DINGE</span></div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">16 KLEINE GRÜNDE</p>
+          <h2 id="reasons-title">16 Gründe <em>warum</em><br>ich dich lieb habe.</h2>
+          <p>Drück auf die Karten. Hinter jeder versteckt sich etwas :) </p>
+        </div>
+        <div class="reason-grid" data-reason-grid aria-label="Sixteen reasons we love Helene"></div>
+        <p class="grid-hint"><span aria-hidden="true">↗</span> Jede Karte enthält einen Text</p>
+      </section>
+
+      <section class="music section-pad" id="music" aria-labelledby="music-title">
+        <div class="music-decoration" aria-hidden="true"><span>♫</span><span>♪</span><span>✦</span></div>
+        <div class="section-index reveal">03 <span>— DIE MUSIK</span></div>
+        <div class="music-layout reveal">
+          <div class="music-intro">
+            <p class="eyebrow">DEIN EIGENER SOUNDTRACK</p>
+            <h2 id="music-title">Die <em> Musik.</em></h2>
+            <p>Jeder Hauptcharakter verdient einen Soundtrack. Drück auf Abspielen, wenn du bereit bist.</p>
+          </div>
+          <div class="player-card">
+            <div class="record-art" aria-hidden="true"><div class="record-center">H<span>♡</span></div></div>
+            <div class="track-meta">
+            <span class="now-playing"><i></i> NUR FÜR DIESEN MOMENT</span>
+              <h3 data-track-title>Yellow</h3>
+              <p data-track-artist>Coldplay</p>
+            </div>
+            <div class="player-controls">
+              <button class="play-button" type="button" aria-label="Play music"><span class="play-icon" aria-hidden="true">▶</span></button>
+              <div class="timeline">
+                <input type="range" class="progress" min="0" max="100" value="0" aria-label="Track progress">
+                <div class="time-row"><span data-current-time>0:00</span><span data-duration>0:00</span></div>
+              </div>
+              <label class="volume-control"><span aria-hidden="true">♪</span><input type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume"></label>
+            </div>
+            <audio data-audio preload="metadata"></audio>
+          </div>
+        </div>
+        <p class="music-footnote">SOUND AN, WELT AUS <span>✦</span></p>
+      </section>
+
+      <section class="surprise section-pad" id="surprise" aria-labelledby="surprise-title">
+        <div class="surprise-glow" aria-hidden="true"></div>
+        <div class="section-index reveal">04 <span>— SAVE THE BEST FOR LAST</span></div>
+        <div class="surprise-content reveal">
+          <p class="eyebrow">EIN LETZTES GESCHENK...</p>
+          <h2 id="surprise-title">Bereit für eine<br><em>letzte Überraschung?</em></h2>
+          <p>Nimm einen tiefen Atemzug, wünsche dir etwas und klicke unten.</p>
+          <button class="button button-light surprise-button" type="button">EIN LETZTES ÜBERRASCHUNG... <span aria-hidden="true">✦</span></button>
+        <div class="surprise-sparkle" aria-hidden="true">✦</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="#home" class="footer-mark" aria-label="Back to top">H<span>♡</span></a>
+      <p>Mit Liebe gemacht für <span data-name>Helene</span> <b>♡</b></p>
+      <span class="footer-year">SWEET SIXTEEN — <span data-year>2026</span></span>
+    </footer>
+
+    <div class="surprise-overlay" data-surprise-overlay aria-hidden="true">
+      <button class="surprise-close" type="button" aria-label="Close surprise">×</button>
+      <div class="confetti-layer" aria-hidden="true"></div>
+      <div class="surprise-message" role="dialog" aria-modal="true" aria-labelledby="surprise-heading">
+        <span class="surprise-overline">HEUTE IST DEIN TAG</span>
+        <div class="surprise-crown" aria-hidden="true">✦ ♡ ✦</div>
+        <h2 id="surprise-heading">HAPPY <span data-age>16</span>TH<br>BIRTHDAY,<br><em data-name>HELENE!</em></h2>
+        <p data-surprise-message></p>
+        <div class="surprise-signoff">DIE WELT IST GLÜCKLICH, DASS DU DA BIST <span>♡</span></div>
+        <button class="button button-light surprise-again" type="button">NOCH EIN WUNSCH <span>✦</span></button>
+      </div>
+    </div>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
+  </body>
+</html>
